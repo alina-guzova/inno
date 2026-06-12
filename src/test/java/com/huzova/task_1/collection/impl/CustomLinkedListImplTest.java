@@ -1,8 +1,9 @@
+package com.huzova.task_1.collection.impl;
+
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Nested;
 import org.junit.jupiter.api.Test;
 import com.huzova.task_1.collection.CustomLinkedList;
-import com.huzova.task_1.collection.impl.CustomLinkedListImpl;
 import com.huzova.task_1.exception.EmptyListException;
 import com.huzova.task_1.exception.ListIndexOutOfBoundsException;
 
